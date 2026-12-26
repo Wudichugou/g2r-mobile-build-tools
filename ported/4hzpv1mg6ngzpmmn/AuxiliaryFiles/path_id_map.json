@@ -1,0 +1,8570 @@
+{
+  "Files": [
+    {
+      "Name": "unity_builtin_extra",
+      "Assets": []
+    },
+    {
+      "Name": "unity default resources",
+      "Assets": [
+        {
+          "PathID": 10001,
+          "Name": "Soft",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10103,
+          "Name": "Font Texture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10200,
+          "Name": "pSphere1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10202,
+          "Name": "Cube",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10203,
+          "Name": "pCylinder1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10204,
+          "Name": "pPlane1",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10205,
+          "Name": "polySurface2",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10206,
+          "Name": "Cylinder",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10207,
+          "Name": "Sphere",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10208,
+          "Name": "Capsule",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10209,
+          "Name": "Plane",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10210,
+          "Name": "Quad",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10211,
+          "Name": "Icosphere",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10212,
+          "Name": "icosahedron",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10213,
+          "Name": "pyramid",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 10400,
+          "Name": "UnityWatermark-small",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10401,
+          "Name": "EscToExit_back",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10402,
+          "Name": "EscToExit_Text",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10406,
+          "Name": "UnityWatermark-trial-big",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10407,
+          "Name": "UnityWatermark-trial",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10408,
+          "Name": "UnityWatermark-beta",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10409,
+          "Name": "UnityWatermark-edu",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10410,
+          "Name": "UnityWatermark-dev",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10411,
+          "Name": "WarningSign",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10413,
+          "Name": "UnityWatermark-proto",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10414,
+          "Name": "UnityWatermarkPlugin-beta",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11001,
+          "Name": "box",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11002,
+          "Name": "button active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11003,
+          "Name": "button hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11004,
+          "Name": "button on hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11005,
+          "Name": "button on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11006,
+          "Name": "button",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11007,
+          "Name": "horizontal scrollbar thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11008,
+          "Name": "horizontal scrollbar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11009,
+          "Name": "horizontalslider",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11010,
+          "Name": "slider thumb active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11011,
+          "Name": "slider thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11012,
+          "Name": "slidert humb hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11013,
+          "Name": "toggle active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11014,
+          "Name": "toggle hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11015,
+          "Name": "toggle on hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11016,
+          "Name": "toggle on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11017,
+          "Name": "toggle on active",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11018,
+          "Name": "toggle",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11019,
+          "Name": "vertical scrollbar thumb",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11020,
+          "Name": "vertical scrollbar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11021,
+          "Name": "verticalslider",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11022,
+          "Name": "window on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11023,
+          "Name": "window",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11024,
+          "Name": "textfield",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11025,
+          "Name": "textfield on",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11026,
+          "Name": "textfield hover",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11993,
+          "Name": "TemplateAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 11995,
+          "Name": "VisualTreeAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 11998,
+          "Name": "StyleSheet",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 12001,
+          "Name": "GUISkin",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 13312,
+          "Name": "Tile",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 13313,
+          "Name": "TileBase",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 15000,
+          "Name": "UnitySplash-HolographicTrackingLoss",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 19000,
+          "Name": "TextSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19001,
+          "Name": "FontAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19002,
+          "Name": "SpriteAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19003,
+          "Name": "TextColorGradient",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19004,
+          "Name": "TextStyleSheet",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19100,
+          "Name": "VectorImage",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19101,
+          "Name": "PanelSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19102,
+          "Name": "UIDocument",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19103,
+          "Name": "PanelTextSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19202,
+          "Name": "ThemeStyleSheet",
+          "Type": "MonoScript"
+        }
+      ]
+    },
+    {
+      "Name": "level1",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets4.assets",
+      "Assets": [
+        {
+          "PathID": 2,
+          "Name": "holy crap lois i won",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 3,
+          "Name": "PeterNULL",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets2.assets",
+      "Assets": [
+        {
+          "PathID": 65,
+          "Name": "Angry074",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 66,
+          "Name": "Bald_Frown0059",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 67,
+          "Name": "Run05",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 68,
+          "Name": "AlarmClockItem",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 69,
+          "Name": "Bald_Frown0029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 70,
+          "Name": "Nod0028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 71,
+          "Name": "sky_270",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 72,
+          "Name": "Bald_Frown0063",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 73,
+          "Name": "Nod0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 74,
+          "Name": "Baldi_Wave0028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 75,
+          "Name": "Baldi_Wave0045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 76,
+          "Name": "4_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 77,
+          "Name": "Bald_Frown0056",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 78,
+          "Name": "HeadShake0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 79,
+          "Name": "Lore",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 80,
+          "Name": "Baldi_Wave0076",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 81,
+          "Name": "Bald_Frown0067",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 82,
+          "Name": "BSODA",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 83,
+          "Name": "Angry034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 84,
+          "Name": "timeseightonetwoIDLE",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 85,
+          "Name": "8",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 86,
+          "Name": "Bald_Frown0051",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 87,
+          "Name": "Bald_Frown0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 88,
+          "Name": "-",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 89,
+          "Name": "Baldi_Wave0074",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 90,
+          "Name": "HeadShake0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 91,
+          "Name": "Baldi_Wave0098",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 92,
+          "Name": "Angry002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 93,
+          "Name": "Angry050",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 94,
+          "Name": "Baldi_Wave0047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 95,
+          "Name": "Nod0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 96,
+          "Name": "HeadShake0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 97,
+          "Name": "SwingDoor0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 98,
+          "Name": "Rope0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 99,
+          "Name": "Nod0029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 100,
+          "Name": "Locker",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 101,
+          "Name": "6_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 102,
+          "Name": "Baldi_Wave0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 103,
+          "Name": "Nod0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 104,
+          "Name": "Angry066",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 105,
+          "Name": "Baldi_Wave0053",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 106,
+          "Name": "Baldi_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 107,
+          "Name": "Angry033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 108,
+          "Name": "Bald_Frown0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 109,
+          "Name": "Baldi_Wave0078",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 110,
+          "Name": "Angry016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 111,
+          "Name": "Angry056",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 112,
+          "Name": "AngryCopycat",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 113,
+          "Name": "HeadShake0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 114,
+          "Name": "Baldi_Wave0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 115,
+          "Name": "Baldi_Wave0090",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 116,
+          "Name": "YCTP2_NoButtons",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 117,
+          "Name": "SchoolAttention",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 118,
+          "Name": "Nod0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 119,
+          "Name": "Baldi_Wave0055",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 120,
+          "Name": "Nod0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 121,
+          "Name": "Angry004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 122,
+          "Name": "1PR_22.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 123,
+          "Name": "Baldi_Wave0063",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 124,
+          "Name": "Baldi_Talk0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 125,
+          "Name": "Baldi_Wave0069",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 126,
+          "Name": "Bald_Frown0047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 127,
+          "Name": "1PR_315",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 128,
+          "Name": "Bald_Frown0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 129,
+          "Name": "Baldi_Wave0059",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 130,
+          "Name": "Baldi_Wave0058",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 131,
+          "Name": "Bald_Frown0052",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 132,
+          "Name": "1PR_180",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 133,
+          "Name": "HeadShake0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 134,
+          "Name": "Baldi_Talk0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 135,
+          "Name": "Nod0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 136,
+          "Name": "Door_80",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 137,
+          "Name": "sorry2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 138,
+          "Name": "Baldi_Wave0079",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 139,
+          "Name": "Angry023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 140,
+          "Name": "6",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 141,
+          "Name": "Run07",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 142,
+          "Name": "Nod0025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 143,
+          "Name": "Baldi_Talk0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 144,
+          "Name": "Baldi_Wave0067",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 145,
+          "Name": "sky_DOWN",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 146,
+          "Name": "Playtime_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 147,
+          "Name": "Baldi_Wave0084",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 148,
+          "Name": "LegallyDistinctThree",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 149,
+          "Name": "Quarter",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 150,
+          "Name": "Bald_Frown0064",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 151,
+          "Name": "Baldi_Wave0062",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 152,
+          "Name": "Nod0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 153,
+          "Name": "9_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 154,
+          "Name": "Baldi_Wave0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 155,
+          "Name": "Nod0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 156,
+          "Name": "C",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 157,
+          "Name": "Baldi_Wave0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 158,
+          "Name": "FacultyDoor_80",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 159,
+          "Name": "Angry067",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 160,
+          "Name": "comic01",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 161,
+          "Name": "HeadShake0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 162,
+          "Name": "Baldi_Talk0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 163,
+          "Name": "Bald_Frown0054",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 164,
+          "Name": "Angry013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 165,
+          "Name": "Baldi_Wave0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 166,
+          "Name": "HeadShake0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 167,
+          "Name": "HeadShake0030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 168,
+          "Name": "Angry011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 169,
+          "Name": "Angry000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 170,
+          "Name": "HeadShake0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 171,
+          "Name": "Angry032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 172,
+          "Name": "Bald_Frown0028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 173,
+          "Name": "Angry054",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 174,
+          "Name": "JumpRope_1",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 175,
+          "Name": "0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 176,
+          "Name": "HeadShake0045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 177,
+          "Name": "Bald_Frown0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 178,
+          "Name": "Angry037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 179,
+          "Name": "0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 180,
+          "Name": "0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 181,
+          "Name": "BSODAMachine",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 182,
+          "Name": "Angry021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 183,
+          "Name": "1PR_135",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 184,
+          "Name": "MissingTexture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 185,
+          "Name": "world",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 186,
+          "Name": "Rope0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 187,
+          "Name": "Bald_Frown0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 188,
+          "Name": "2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 189,
+          "Name": "Angry009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 190,
+          "Name": "5_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 191,
+          "Name": "1PR_157.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 192,
+          "Name": "Nod0027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 193,
+          "Name": "g",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 194,
+          "Name": "Ceiling",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 195,
+          "Name": "Bald_Frown0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 196,
+          "Name": "Baldi_Wave0094",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 197,
+          "Name": "Angry022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 198,
+          "Name": "Baldi_Wave0071",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 199,
+          "Name": "pencils",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 200,
+          "Name": "Carpet",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 201,
+          "Name": "WestExit",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 202,
+          "Name": "Bald_Frown0071",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 203,
+          "Name": "Angry041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 204,
+          "Name": "Baldi_Wave0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 205,
+          "Name": "Nod0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 206,
+          "Name": "Angry075",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 207,
+          "Name": "Rope0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 208,
+          "Name": "timeseightonetwoANGRY",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 209,
+          "Name": "Phone",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 210,
+          "Name": "Angry015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 211,
+          "Name": "Principal",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 212,
+          "Name": "Angry060",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 213,
+          "Name": "HeadShake0026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 214,
+          "Name": "Baldi_Wave0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 215,
+          "Name": "sky_90",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 216,
+          "Name": "Baldi_Wave0060",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 217,
+          "Name": "Angry070",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 218,
+          "Name": "Bald_Frown0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 219,
+          "Name": "HeadShake0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 220,
+          "Name": "HeadShake0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 221,
+          "Name": "ZestyMachine",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 222,
+          "Name": "Angry024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 223,
+          "Name": "FacultyDoor_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 224,
+          "Name": "HeadShake0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 225,
+          "Name": "1",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 226,
+          "Name": "Baldi_Wave0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 227,
+          "Name": "Angry003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 228,
+          "Name": "Angry010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 229,
+          "Name": "Angry019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 230,
+          "Name": "food",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 231,
+          "Name": "Bald_Frown0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 232,
+          "Name": "Baldi_Talk0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 233,
+          "Name": "Nod0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 234,
+          "Name": "Rope0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 235,
+          "Name": "Baldi_Wave0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 236,
+          "Name": "Nod0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 237,
+          "Name": "Angry064",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 238,
+          "Name": "Bald_Frown0045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 239,
+          "Name": "7",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 240,
+          "Name": "Angry046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 241,
+          "Name": "Angry081",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 242,
+          "Name": "Angry030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 243,
+          "Name": "Homestar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 244,
+          "Name": "Tape",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 245,
+          "Name": "Angry082",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 246,
+          "Name": "Bald_Frown0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 247,
+          "Name": "Angry006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 248,
+          "Name": "Baldi_Wave0050",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 249,
+          "Name": "Bald_Frown0065",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 250,
+          "Name": "Angry065",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 251,
+          "Name": "Baldi_Wave0097",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 252,
+          "Name": "Baldi_Talk0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 253,
+          "Name": "Angry045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 254,
+          "Name": "Nod0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 255,
+          "Name": "Baldi_Talk0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 256,
+          "Name": "Baldi_Talk0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 257,
+          "Name": "Angry014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 258,
+          "Name": "Baldi_Wave0064",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 259,
+          "Name": "Bald_Frown0058",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 260,
+          "Name": "HeadShake0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 261,
+          "Name": "Bald_Frown0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 262,
+          "Name": "JumpRope_3",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 263,
+          "Name": "HeadShake0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 264,
+          "Name": "Notebooks",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 265,
+          "Name": "PRI_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 266,
+          "Name": "Nod0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 267,
+          "Name": "Globe",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 268,
+          "Name": "Bald_Frown0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 269,
+          "Name": "TileFloor",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 270,
+          "Name": "HeadShake0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 271,
+          "Name": "SchoolRulesPoster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 272,
+          "Name": "3",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 273,
+          "Name": "BSODA_Spray",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 274,
+          "Name": "HeadShake0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 275,
+          "Name": "Baldi_Wave0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 276,
+          "Name": "Grass",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 277,
+          "Name": "Run10",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 278,
+          "Name": "HeadShake0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 279,
+          "Name": "Baldi_Talk0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 280,
+          "Name": "-_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 281,
+          "Name": "wow",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 282,
+          "Name": "Baldi_Talk0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 283,
+          "Name": "PlaceFace",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 284,
+          "Name": "Angry044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 285,
+          "Name": "Baldi_Wave0072",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 286,
+          "Name": "Angry001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 287,
+          "Name": "Baldi_Wave0087",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 288,
+          "Name": "Bald_Frown0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 289,
+          "Name": "Angry072",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 290,
+          "Name": "HeadShake0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 291,
+          "Name": "Angry057",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 292,
+          "Name": "Nod0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 293,
+          "Name": "Nod0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 294,
+          "Name": "Nod0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 295,
+          "Name": "Bald_Frown0057",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 296,
+          "Name": "Baldi_Wave0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 297,
+          "Name": "Angry017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 298,
+          "Name": "BootsPoster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 299,
+          "Name": "Angry051",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 300,
+          "Name": "Bald_Frown0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 301,
+          "Name": "Baldi_Wave0048",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 302,
+          "Name": "Baldi_Wave0099",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 303,
+          "Name": "Baldi_Wave0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 304,
+          "Name": "Angry039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 305,
+          "Name": "Angry077",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 306,
+          "Name": "Nod0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 307,
+          "Name": "fence",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 308,
+          "Name": "Run01",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 309,
+          "Name": "Baldi_Wave0030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 310,
+          "Name": "comic00",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 311,
+          "Name": "Nod0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 312,
+          "Name": "Run04",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 313,
+          "Name": "Bald_Frown0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 314,
+          "Name": "Baldi_Talk0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 315,
+          "Name": "Prize_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 316,
+          "Name": "Nod0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 317,
+          "Name": "Baldi_Wave0081",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 318,
+          "Name": "Baldi_Wave0026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 319,
+          "Name": "HeadShake0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 320,
+          "Name": "Baldi_Wave0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 321,
+          "Name": "Rope0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 322,
+          "Name": "Run00",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 323,
+          "Name": "Bald_Frown0070",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 324,
+          "Name": "Baldi_Wave0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 325,
+          "Name": "1PR_67.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 326,
+          "Name": "Rope0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 327,
+          "Name": "SwingDoor60",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 328,
+          "Name": "Baldi_Wave0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 329,
+          "Name": "2_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 330,
+          "Name": "1PR_202.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 331,
+          "Name": "Bully_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 332,
+          "Name": "Baldi_Talk0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 333,
+          "Name": "Bald_Frown0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 334,
+          "Name": "Bald_Frown0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 335,
+          "Name": "0_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 336,
+          "Name": "Cheese",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 337,
+          "Name": "WhiteBrickWall",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 338,
+          "Name": "Bald_Frown0060",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 339,
+          "Name": "Baldi_Wave0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 340,
+          "Name": "HeadShake0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 341,
+          "Name": "Angry058",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 342,
+          "Name": "Key",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 343,
+          "Name": "Rope0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 344,
+          "Name": "Angry020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 345,
+          "Name": "Angry052",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 346,
+          "Name": "Nod0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 347,
+          "Name": "Bald_Frown0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 348,
+          "Name": "Baldi_Wave0051",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 349,
+          "Name": "Angry049",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 350,
+          "Name": "Baldi_Wave0082",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 351,
+          "Name": "BootsIcon",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 352,
+          "Name": "Angry005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 353,
+          "Name": "Baldi_Wave0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 354,
+          "Name": "Run08",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 355,
+          "Name": "Baldi_Wave0096",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 356,
+          "Name": "Nod0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 357,
+          "Name": "Angry043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 358,
+          "Name": "Baldi_Wave0075",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 359,
+          "Name": "Baldi_Wave0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 360,
+          "Name": "Door_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 361,
+          "Name": "Crafters_Ohno",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 362,
+          "Name": "dab",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 363,
+          "Name": "Angry038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 364,
+          "Name": "JumpRope_6",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 365,
+          "Name": "Bald_Frown0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 366,
+          "Name": "boots",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 367,
+          "Name": "Angry071",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 368,
+          "Name": "JumpRope_4",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 369,
+          "Name": "Run02",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 370,
+          "Name": "Angry083",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 371,
+          "Name": "HeadShake0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 372,
+          "Name": "SouthExit",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 373,
+          "Name": "Bald_Frown0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 374,
+          "Name": "JumpRope_5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 375,
+          "Name": "HeadShake0027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 376,
+          "Name": "Baldi_Talk0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 377,
+          "Name": "HeadShake0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 378,
+          "Name": "Nod0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 379,
+          "Name": "Locker_Side",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 380,
+          "Name": "Nod0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 381,
+          "Name": "Angry062",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 382,
+          "Name": "1_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 383,
+          "Name": "Bald_Frown0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 384,
+          "Name": "Angry007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 385,
+          "Name": "Bald_Frown0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 386,
+          "Name": "Bald_Frown0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 387,
+          "Name": "Nod0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 388,
+          "Name": "7_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 389,
+          "Name": "Bald_Frown0049",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 390,
+          "Name": "Angry027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 391,
+          "Name": "wd_nosquee",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 392,
+          "Name": "Angry031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 393,
+          "Name": "Angry080",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 394,
+          "Name": "Nod0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 395,
+          "Name": "1PR_45",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 396,
+          "Name": "Bald_Frown0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 397,
+          "Name": "Plant",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 398,
+          "Name": "Angry048",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 399,
+          "Name": "Nod0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 400,
+          "Name": "Baldi_Wave0088",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 401,
+          "Name": "Baldi_Wave0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 402,
+          "Name": "Nod0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 403,
+          "Name": "Nod0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 404,
+          "Name": "9",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 405,
+          "Name": "JumpRope_2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 406,
+          "Name": "Rope0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 407,
+          "Name": "Baldi_Wave0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 408,
+          "Name": "Bald_Frown0030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 409,
+          "Name": "Baldi_Wave0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 410,
+          "Name": "Crafters_Normal",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 411,
+          "Name": "X",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 412,
+          "Name": "Baldi_Wave0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 413,
+          "Name": "Baldi_Wave0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 414,
+          "Name": "Baldi_Wave0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 415,
+          "Name": "1PR_337.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 416,
+          "Name": "Baldi_Wave0077",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 417,
+          "Name": "Bald_Frown0027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 418,
+          "Name": "Bald_Frown0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 419,
+          "Name": "Bald_Frown0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 420,
+          "Name": "RAMstick",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 421,
+          "Name": "Rope0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 422,
+          "Name": "Baldi_Wave0066",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 423,
+          "Name": "TapePlayerOpen",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 424,
+          "Name": "Baldi_Wave0049",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 425,
+          "Name": "Angry063",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 426,
+          "Name": "Baldi_Wave0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 427,
+          "Name": "Run03",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 428,
+          "Name": "1PR_225",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 429,
+          "Name": "OK",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 430,
+          "Name": "HeadShake0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 431,
+          "Name": "Baldi_Talk0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 432,
+          "Name": "Angry084",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 433,
+          "Name": "Rope0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 434,
+          "Name": "Angry012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 435,
+          "Name": "Rope0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 436,
+          "Name": "Bald_Frown0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 437,
+          "Name": "Baldi_Wave0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 438,
+          "Name": "Bald_Frown0053",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 439,
+          "Name": "SafetyScissors",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 440,
+          "Name": "Baldi_Wave0073",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 441,
+          "Name": "99",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 442,
+          "Name": "Nod0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 443,
+          "Name": "Bald_Frown0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 444,
+          "Name": "Baldi_Wave0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 445,
+          "Name": "Bald_Frown0025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 446,
+          "Name": "Angry068",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 447,
+          "Name": "Nod0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 448,
+          "Name": "Nod0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 449,
+          "Name": "Bald_Frown0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 450,
+          "Name": "Angry069",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 451,
+          "Name": "Baldi_Wave0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 452,
+          "Name": "Angry028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 453,
+          "Name": "HeadShake0028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 454,
+          "Name": "Baldi_Talk0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 455,
+          "Name": "HeadShake0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 456,
+          "Name": "Baldi_Wave0061",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 457,
+          "Name": "HeadShake0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 458,
+          "Name": "ExitSign",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 459,
+          "Name": "Bald_Frown0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 460,
+          "Name": "Baldi_Talk0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 461,
+          "Name": "Angry079",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 462,
+          "Name": "HeadShake0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 463,
+          "Name": "1PR_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 464,
+          "Name": "8_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 465,
+          "Name": "Angry055",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 466,
+          "Name": "Baldi_Wave0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 467,
+          "Name": "sky_UP",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 468,
+          "Name": "Nod0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 469,
+          "Name": "Baldi_Wave0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 470,
+          "Name": "Bald_Frown0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 471,
+          "Name": "Baldi_Wave0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 472,
+          "Name": "Bald_Frown0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 473,
+          "Name": "WallFade",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 474,
+          "Name": "EnergyFlavoredZestyBar",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 475,
+          "Name": "Baldi_Talk0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 476,
+          "Name": "Baldi_Talk0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 477,
+          "Name": "5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 478,
+          "Name": "Baldi_Wave0086",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 479,
+          "Name": "Nod0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 480,
+          "Name": "sky_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 481,
+          "Name": "Angry035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 482,
+          "Name": "Bald_Frown0026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 483,
+          "Name": "0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 484,
+          "Name": "Baldi_Talk0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 485,
+          "Name": "Baldi_Wave0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 486,
+          "Name": "1PR_247.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 487,
+          "Name": "HeadShake0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 488,
+          "Name": "1PR_112.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 489,
+          "Name": "Nod0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 490,
+          "Name": "4",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 491,
+          "Name": "Bald_Frown0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 492,
+          "Name": "Baldi_Wave0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 493,
+          "Name": "Math",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 494,
+          "Name": "Angry053",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 495,
+          "Name": "ScissorsPoster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 496,
+          "Name": "Baldi_Wave0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 497,
+          "Name": "Bald_Frown0068",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 498,
+          "Name": "Baldi_Wave0093",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 499,
+          "Name": "Bald_Frown0069",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 500,
+          "Name": "Nod0047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 501,
+          "Name": "Baldi_Wave0091",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 502,
+          "Name": "papers",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 503,
+          "Name": "Angry040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 504,
+          "Name": "Bald_Frown0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 505,
+          "Name": "Baldi_Talk0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 506,
+          "Name": "Run06",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 507,
+          "Name": "Angry025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 508,
+          "Name": "HeadShake0029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 509,
+          "Name": "Angry076",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 510,
+          "Name": "HeadShake0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 511,
+          "Name": "Nod0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 512,
+          "Name": "Rope0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 513,
+          "Name": "TapePlayerClosed",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 514,
+          "Name": "Angry042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 515,
+          "Name": "HeadShake0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 516,
+          "Name": "1PR_292.5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 517,
+          "Name": "Baldi_Wave0070",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 518,
+          "Name": "Baldi_Wave0080",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 519,
+          "Name": "0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 520,
+          "Name": "HeadShake0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 521,
+          "Name": "sky_180",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 522,
+          "Name": "recyclefood",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 523,
+          "Name": "Bald_Frown0066",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 524,
+          "Name": "Run09",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 525,
+          "Name": "Bald_Frown0050",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 526,
+          "Name": "Blank",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 527,
+          "Name": "PhonePoster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 528,
+          "Name": "Bald_Frown0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 529,
+          "Name": "Bald_Frown0055",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 530,
+          "Name": "Sweep_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 531,
+          "Name": "Baldi_Wave0057",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 532,
+          "Name": "Angry047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 533,
+          "Name": "Window",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 534,
+          "Name": "Baldi_Talk0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 535,
+          "Name": "JumpRope_None",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 536,
+          "Name": "WD_NoSqueePoster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 537,
+          "Name": "wood",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 538,
+          "Name": "AlarmClockDrop",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 539,
+          "Name": "Bald_Frown0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 540,
+          "Name": "Bald_Frown0062",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 541,
+          "Name": "HeadShake0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 542,
+          "Name": "Baldi_Wave0068",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 543,
+          "Name": "Nod0026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 544,
+          "Name": "HeadShake0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 545,
+          "Name": "EastExit",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 546,
+          "Name": "Crafters_Poster",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 547,
+          "Name": "Baldi_Wave0065",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 548,
+          "Name": "Bald_Frown0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 549,
+          "Name": "Baldi_Wave0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 550,
+          "Name": "Angry059",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 551,
+          "Name": "Baldi_Wave0056",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 552,
+          "Name": "HeadShake0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 553,
+          "Name": "0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 554,
+          "Name": "HeadShake0025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 555,
+          "Name": "Rope0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 556,
+          "Name": "Baldi_Talk0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 557,
+          "Name": "HeadShake0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 558,
+          "Name": "Angry073",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 559,
+          "Name": "SwingDoor0_Locked",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 560,
+          "Name": "Baldi_Wave0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 561,
+          "Name": "Angry026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 562,
+          "Name": "HeadShake0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 563,
+          "Name": "Angry078",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 564,
+          "Name": "Baldi_Wave0027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 565,
+          "Name": "JumpRope_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 566,
+          "Name": "C_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 567,
+          "Name": "NorthExit",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 568,
+          "Name": "HeadShake0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 569,
+          "Name": "Bald_Frown0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 570,
+          "Name": "Rope0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 571,
+          "Name": "Bald_Frown0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 572,
+          "Name": "Angry061",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 573,
+          "Name": "Baldi_Wave0025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 574,
+          "Name": "HeadShake0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 575,
+          "Name": "Angry008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 576,
+          "Name": "bully_final",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 577,
+          "Name": "3_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 578,
+          "Name": "Angry029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 579,
+          "Name": "Nod0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 580,
+          "Name": "Bald_Frown0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 581,
+          "Name": "YellowDoorLock",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 582,
+          "Name": "Nod0030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 583,
+          "Name": "Angry036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 584,
+          "Name": "HeadShake0047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 585,
+          "Name": "HeadShake0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 586,
+          "Name": "1PR_90",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 587,
+          "Name": "HeadShake0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 588,
+          "Name": "Nod0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 589,
+          "Name": "Nod0045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 590,
+          "Name": "OK_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 591,
+          "Name": "Nod0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 592,
+          "Name": "Baldi_Wave0092",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 593,
+          "Name": "Angry018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 594,
+          "Name": "Nod0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 595,
+          "Name": "Bald_Frown0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 596,
+          "Name": "Gotta Sweep Sprite",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 597,
+          "Name": "Baldi_Wave0083",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 598,
+          "Name": "HeadShake0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 599,
+          "Name": "HeadShake0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 600,
+          "Name": "Nod0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 601,
+          "Name": "Baldi_Wave0054",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 602,
+          "Name": "Rope0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 603,
+          "Name": "Bald_Frown0061",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 604,
+          "Name": "Baldi_Wave0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 605,
+          "Name": "Baldi_Wave0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 606,
+          "Name": "DividedBySixThreeOneIDLE",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 607,
+          "Name": "Baldi_Wave0095",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 608,
+          "Name": "Baldi_Wave0029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 609,
+          "Name": "Baldi_Wave0085",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 610,
+          "Name": "1PR_270",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 611,
+          "Name": "Baldi_Wave0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 612,
+          "Name": "Baldi_Wave0052",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 613,
+          "Name": "ItemSlots",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 614,
+          "Name": "Baldi_Talk0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 615,
+          "Name": "Baldi_Wave0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 616,
+          "Name": "TeleporterIcon",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 617,
+          "Name": "Baldi_Talk0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 618,
+          "Name": "Bald_Frown0048",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 619,
+          "Name": "Baldi_Wave0089",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 620,
+          "Name": "CombinedMeshes_BSODA_Side_-856454",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 621,
+          "Name": "CombinedMeshes_Desk_-103404",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 622,
+          "Name": "CombinedMeshes_Desk_-162226",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 623,
+          "Name": "CombinedMeshes_Desk_-177138",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 624,
+          "Name": "CombinedMeshes_Desk_-453584",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 625,
+          "Name": "CombinedMeshes_Desk_-856402",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 626,
+          "Name": "CombinedMeshes_LockerSide_-826668",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 627,
+          "Name": "CombinedMeshes_Locker_-826616",
+          "Type": "Mesh"
+        },
+        {
+          "PathID": 646,
+          "Name": "CFT_Intro",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 647,
+          "Name": "PRI_60Sec",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 648,
+          "Name": "BAL_Screech",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 649,
+          "Name": "respawn",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 650,
+          "Name": "PT_8",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 651,
+          "Name": "BAL_General_Problem2",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 652,
+          "Name": "mus_Playtime",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 653,
+          "Name": "PT_5",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 654,
+          "Name": "PRI_NoDrinking",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 655,
+          "Name": "PT_1",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 656,
+          "Name": "PRI_NoLockers",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 657,
+          "Name": "ambience",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 658,
+          "Name": "PT_10",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 659,
+          "Name": "B_GiveGreat",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 660,
+          "Name": "1PR_AmComing",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 661,
+          "Name": "creepy sound",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 662,
+          "Name": "B_TakeThat",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 663,
+          "Name": "clocktick",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 664,
+          "Name": "BAL_Praise2",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 665,
+          "Name": "Bang",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 666,
+          "Name": "BAL_Math_Minus",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 667,
+          "Name": "GS_Intro",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 668,
+          "Name": "BAL_Math_4",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 669,
+          "Name": "BAL_Math_Plus",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 670,
+          "Name": "PRI_45Sec",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 671,
+          "Name": "BAL_Math_7",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 672,
+          "Name": "1PR_AmLooking",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 673,
+          "Name": "PRI_KnowBetter",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 674,
+          "Name": "BAL_Math_9",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 675,
+          "Name": "1PR_BeenProgrammed",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 676,
+          "Name": "PRI_99Sec",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 677,
+          "Name": "BAL_Math_2",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 678,
+          "Name": "B_TakeCandy",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 679,
+          "Name": "PT_4",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 680,
+          "Name": "PT_6",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 681,
+          "Name": "Buzz",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 682,
+          "Name": "BAL_General_Problem3",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 683,
+          "Name": "BAL_Math_6",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 684,
+          "Name": "Interrupted",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 685,
+          "Name": "delay",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 686,
+          "Name": "Teleport",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 687,
+          "Name": "1PR_Marry",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 688,
+          "Name": "1PR_ISeeYou",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 689,
+          "Name": "BAL_Praise5",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 690,
+          "Name": "dulcimer",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 691,
+          "Name": "ThreeRipoff",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 692,
+          "Name": "mus_Learn",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 693,
+          "Name": "PRI_NoEscaping",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 694,
+          "Name": "PT_3",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 695,
+          "Name": "PRI_YourParents",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 696,
+          "Name": "tone",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 697,
+          "Name": "CyanGuy",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 698,
+          "Name": "PT_Instructions",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 699,
+          "Name": "PT_2",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 700,
+          "Name": "BAL_Math_1",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 701,
+          "Name": "BAL_Math_Times",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 702,
+          "Name": "fret",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 703,
+          "Name": "BAL_Math_Intro",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 704,
+          "Name": "soda_spray",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 705,
+          "Name": "noise",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 706,
+          "Name": "B_Donation",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 707,
+          "Name": "BAL_Praise1",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 708,
+          "Name": "PT_LetsPlay",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 709,
+          "Name": "swingdoor_open",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 710,
+          "Name": "BAL_Praise4",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 711,
+          "Name": "PRI_NoBullying",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 712,
+          "Name": "GmodSwitch",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 713,
+          "Name": "B_NoItems",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 714,
+          "Name": "AntiHearing",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 715,
+          "Name": "CFT_Loop",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 716,
+          "Name": "BAL_Math_0",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 717,
+          "Name": "ThatGuysInsane",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 718,
+          "Name": "BAL_Math_Equals",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 719,
+          "Name": "door_close",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 720,
+          "Name": "BAL_Math_Divided",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 721,
+          "Name": "BAL_Math_5",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 722,
+          "Name": "BAL_Math_3",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 723,
+          "Name": "BAL_Praise3",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 724,
+          "Name": "1PR_OhNo",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 725,
+          "Name": "PT_9",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 726,
+          "Name": "PRI_NoFaculty",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 727,
+          "Name": "bell",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 728,
+          "Name": "PT_Sad",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 729,
+          "Name": "PRI_WhenLearn",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 730,
+          "Name": "1PR_HaveLost",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 731,
+          "Name": "MEC_SLINGSHOT",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 732,
+          "Name": "BAL_General_Problem1",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 733,
+          "Name": "BAL_Math_8",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 734,
+          "Name": "GS_GottaSweep",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 735,
+          "Name": "PRI_NoEating",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 736,
+          "Name": "PRI_15Sec",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 737,
+          "Name": "PT_Laugh",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 738,
+          "Name": "PRI_Whistle",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 739,
+          "Name": "PT_WannaPlay",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 740,
+          "Name": "RequestLOOP",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 741,
+          "Name": "door_open",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 742,
+          "Name": "ErrorCollect",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 743,
+          "Name": "PRI_DetentionForYou",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 744,
+          "Name": "1PR_Motor",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 745,
+          "Name": "PRI_NoRunning",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 746,
+          "Name": "can_spray",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 747,
+          "Name": "BAL_General_HowTo",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 748,
+          "Name": "PRI_30Sec",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 749,
+          "Name": "PRI_NoStabbing",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 750,
+          "Name": "BAL_Door",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 751,
+          "Name": "FunkyUnc",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 752,
+          "Name": "PT_7",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 753,
+          "Name": "1PR_IHug",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "level7",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets0.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "WarningScreen",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "Slenderman",
+          "Type": "RenderTexture"
+        }
+      ]
+    },
+    {
+      "Name": "level6",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets5.assets",
+      "Assets": [
+        {
+          "PathID": 8,
+          "Name": "BaldiDoorOpen",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 9,
+          "Name": "Font Texture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10,
+          "Name": "Baldi_Slap0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11,
+          "Name": "Banana",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 12,
+          "Name": "MardSpeak_7",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 13,
+          "Name": "secretwall",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 14,
+          "Name": "Baldi_Slap0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 15,
+          "Name": "BaldisBlackboard",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 16,
+          "Name": "Baldi_Slap0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 17,
+          "Name": "MardSpeak_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 18,
+          "Name": "Deformation",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 19,
+          "Name": "Baldi_Slap0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 20,
+          "Name": "MardSpeak_3",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 21,
+          "Name": "MardSpeak_8",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 22,
+          "Name": "Mustard",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 23,
+          "Name": "MardSpeak_1",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 24,
+          "Name": "MardSpeak_5",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 25,
+          "Name": "MardSpeak_9",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 26,
+          "Name": "MardSpeak_2",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 27,
+          "Name": "BaldiDoor",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 28,
+          "Name": "PlaceHolder",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 29,
+          "Name": "Baldi_Slap0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 30,
+          "Name": "MardSpeak_4",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 31,
+          "Name": "MardSpeak_6",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 33,
+          "Name": "LoudNoiseIntroLoop",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 34,
+          "Name": "PT_Congrats",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 35,
+          "Name": "mus_hang",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 36,
+          "Name": "PT_Oops",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 37,
+          "Name": "Loud noise 3_Loop",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 38,
+          "Name": "BAL_AllNotebooks",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 39,
+          "Name": "quiet noise loop",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 40,
+          "Name": "BAL_GetPrize",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 41,
+          "Name": "BAL_GetPrize_Mobile",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 42,
+          "Name": "Loud noise 3",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 43,
+          "Name": "MinusSixSevenFourOne",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 44,
+          "Name": "BAL_Slap",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 45,
+          "Name": "monologue",
+          "Type": "AudioClip"
+        },
+        {
+          "PathID": 46,
+          "Name": "PT_ReadyGo",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "globalgamemanagers",
+      "Assets": []
+    },
+    {
+      "Name": "sharedassets1.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "UISprite",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "Background",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "InputFieldBackground",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 6,
+          "Name": "HeadSpin0025",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 7,
+          "Name": "HeadSpin0043",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 8,
+          "Name": "HeadSpin0001",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 9,
+          "Name": "SizeSmall_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 10,
+          "Name": "Cannotfulfillmenu",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 11,
+          "Name": "HeadSpin0026",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 12,
+          "Name": "How_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 13,
+          "Name": "HeadSpin0045",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 14,
+          "Name": "HeadSpin0019",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 15,
+          "Name": "COMIC_Pro Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 16,
+          "Name": "Start",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 17,
+          "Name": "HeadSpin0004",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 18,
+          "Name": "UiSize_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 19,
+          "Name": "RunSprite",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 20,
+          "Name": "Options_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 21,
+          "Name": "HeadSpin0042",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 22,
+          "Name": "HeadSpin0027",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 23,
+          "Name": "HeadSpin0032",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 24,
+          "Name": "SelectSize",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 25,
+          "Name": "Credits_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 26,
+          "Name": "HeadSpin0014",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 27,
+          "Name": "HeadSpin0024",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 28,
+          "Name": "Endless",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 29,
+          "Name": "HeadSpin0040",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 30,
+          "Name": "Exit_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 31,
+          "Name": "Controls_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 32,
+          "Name": "Check",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 33,
+          "Name": "HeadSpin0005",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 34,
+          "Name": "Turn_Sensitivity",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 35,
+          "Name": "Rumble_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 36,
+          "Name": "HeadSpin0011",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 37,
+          "Name": "SizeAuto_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 38,
+          "Name": "HeadSpin0046",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 39,
+          "Name": "HeightLow",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 40,
+          "Name": "HeadSpin0017",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 41,
+          "Name": "HeadSpin0007",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 42,
+          "Name": "HeadSpin0044",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 43,
+          "Name": "HeadSpin0038",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 44,
+          "Name": "HeadSpin0015",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 45,
+          "Name": "SizeXLarge",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 46,
+          "Name": "Back_White_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 47,
+          "Name": "Back_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 48,
+          "Name": "Back_White",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 49,
+          "Name": "HeadSpin0023",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 50,
+          "Name": "HeadSpin0010",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 51,
+          "Name": "HeadSpin0033",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 52,
+          "Name": "HeadSpin0006",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 53,
+          "Name": "HeadSpin0000",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 54,
+          "Name": "HeadSpin0021",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 55,
+          "Name": "HeadSpin0031",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 56,
+          "Name": "SizeSmall",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 57,
+          "Name": "HeadSpin0039",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 58,
+          "Name": "Start_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 59,
+          "Name": "Analog_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 60,
+          "Name": "Turn",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 61,
+          "Name": "HeadSpin0009",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 62,
+          "Name": "CursorSprite2D",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 63,
+          "Name": "HeadSpin0003",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 64,
+          "Name": "HeadSpin0012",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 65,
+          "Name": "Exit",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 66,
+          "Name": "SizeLarge",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 67,
+          "Name": "Stick",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 68,
+          "Name": "SizeAuto",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 69,
+          "Name": "SelectHeight",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 70,
+          "Name": "HeadSpin0016",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 71,
+          "Name": "HeadSpin0013",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 72,
+          "Name": "Endless_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 73,
+          "Name": "HeadSpin0037",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 74,
+          "Name": "HeadSpin0035",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 75,
+          "Name": "Options",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 76,
+          "Name": "HeadSpin0029",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 77,
+          "Name": "HeadSpin0047",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 78,
+          "Name": "HeightHigh_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 79,
+          "Name": "HeadSpin0018",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 80,
+          "Name": "HeadSpin0041",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 81,
+          "Name": "Credits",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 82,
+          "Name": "HeadSpin0002",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 83,
+          "Name": "SizeLarge_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 84,
+          "Name": "Menu",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 85,
+          "Name": "HeadSpin0036",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 86,
+          "Name": "Credits_1",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 87,
+          "Name": "HeadSpin0028",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 88,
+          "Name": "Back",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 89,
+          "Name": "Story",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 90,
+          "Name": "Menu_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 91,
+          "Name": "SizeMedium_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 92,
+          "Name": "HeightLow_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 93,
+          "Name": "Story_0",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 94,
+          "Name": "Rumble",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 95,
+          "Name": "SizeMedium",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 96,
+          "Name": "Controls",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 97,
+          "Name": "How",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 98,
+          "Name": "SizeXLarge_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 99,
+          "Name": "HeadSpin0020",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 100,
+          "Name": "UiSize",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 101,
+          "Name": "Story_Selected",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 102,
+          "Name": "HeadSpin0034",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 103,
+          "Name": "HeadSpin0022",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 104,
+          "Name": "HeadSpin0030",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 105,
+          "Name": "HeightHigh",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 106,
+          "Name": "HeadSpin0008",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 107,
+          "Name": "Mirror",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 108,
+          "Name": "Analog",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 110,
+          "Name": "CannotFulfill",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets7.assets",
+      "Assets": [
+        {
+          "PathID": 2,
+          "Name": "MyBodyIsSlowlyDecomposingHelpMe",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 3,
+          "Name": "CongratsYouBeatMyMeat",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "level2",
+      "Assets": []
+    },
+    {
+      "Name": "level4",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "level5",
+      "Assets": []
+    },
+    {
+      "Name": "level3",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets6.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "TITLE_BG",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "Test",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "level0",
+      "Assets": [
+        {
+          "PathID": 1,
+          "Name": "",
+          "Type": "Cubemap"
+        }
+      ]
+    },
+    {
+      "Name": "sharedassets3.assets",
+      "Assets": [
+        {
+          "PathID": 2,
+          "Name": "minusfourfivetwo",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 3,
+          "Name": "99",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "dividedbysixthreeone",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "subjectmalfunction",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 6,
+          "Name": "timeseightonetwo",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 7,
+          "Name": "ohno",
+          "Type": "AudioClip"
+        }
+      ]
+    },
+    {
+      "Name": "resources.assets",
+      "Assets": [
+        {
+          "PathID": 24,
+          "Name": "UIMask",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 25,
+          "Name": "Bangers SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 26,
+          "Name": "Wipe Pattern - Circle",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 27,
+          "Name": "White1px",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 28,
+          "Name": "Fruit Jelly (B\u0026W)",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 29,
+          "Name": "Floor Cement",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 30,
+          "Name": "Gradient Diagonal (Color)",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 31,
+          "Name": "Font Texture",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 32,
+          "Name": "UIFoldoutClosed",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 33,
+          "Name": "Sand Normal Map",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 34,
+          "Name": "Default Sprites",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 35,
+          "Name": "UIFoldoutOpened",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 36,
+          "Name": "UICheckMark",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 37,
+          "Name": "UIElement8px",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 38,
+          "Name": "EmojiOne",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 39,
+          "Name": "Brushed Metal 3",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 40,
+          "Name": "DropCap Numbers",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 41,
+          "Name": "LiberationSans SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 42,
+          "Name": "Anton SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 43,
+          "Name": "Electronic Highway Sign SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 44,
+          "Name": "Oswald Bold SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 45,
+          "Name": "Roboto-Bold SDF Atlas",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 57,
+          "Name": "LineBreaking Leading Characters",
+          "Type": "TextAsset"
+        },
+        {
+          "PathID": 58,
+          "Name": "LineBreaking Following Characters",
+          "Type": "TextAsset"
+        }
+      ]
+    },
+    {
+      "Name": "globalgamemanagers.assets",
+      "Assets": [
+        {
+          "PathID": 3,
+          "Name": "Splash Screen Unity Logo",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 4,
+          "Name": "DecompileLogo",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 5,
+          "Name": "CursorSprite",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 6,
+          "Name": "MM12 Logo transparent",
+          "Type": "Texture2D"
+        },
+        {
+          "PathID": 7,
+          "Name": "DebugUIHandlerIndirectToggle",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 8,
+          "Name": "DictionaryExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 9,
+          "Name": "LayoutRebuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 10,
+          "Name": "AnimationPreviewUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 11,
+          "Name": "PositionAsUV1",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 12,
+          "Name": "GameOverScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 13,
+          "Name": "DebugUI.Containers",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 14,
+          "Name": "AnimationPlayableAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 15,
+          "Name": "IShaderVariantSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 16,
+          "Name": "IHttpClient",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 17,
+          "Name": "RemoteTestResultData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 18,
+          "Name": "ProbeVolumeSceneData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 19,
+          "Name": "OptionsManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 20,
+          "Name": "TMP_SubMeshUI",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 21,
+          "Name": "HashFNV1A32",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 22,
+          "Name": "SceneRenderPipeline",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 23,
+          "Name": "CoreAttributes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 24,
+          "Name": "TMP_SubMesh",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 25,
+          "Name": "ProbeBrickPool",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 26,
+          "Name": "ScheduledInvocation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 27,
+          "Name": "AdImpressionEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 28,
+          "Name": "Texture2DAtlas",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 29,
+          "Name": "RenderGraphResourceComputeBuffer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 30,
+          "Name": "HttpServiceConfig",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 31,
+          "Name": "TMP_FontAssetUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 32,
+          "Name": "RawRenderQueue",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 33,
+          "Name": "UIBehaviour",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 34,
+          "Name": "CameraScript_Simple",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 35,
+          "Name": "RequestFailedException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 36,
+          "Name": "LogEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 37,
+          "Name": "DebugUIHandlerEnumField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 38,
+          "Name": "CanvasScaler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 39,
+          "Name": "Dropdown",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 40,
+          "Name": "MinimumBinaryHeap",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 41,
+          "Name": "OuterUnityTestActionCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 42,
+          "Name": "AudioClipProperties",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 43,
+          "Name": "DummyShaderLibrary",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 44,
+          "Name": "VisibilityAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 45,
+          "Name": "PlaymodeTestsController",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 46,
+          "Name": "TMP_TextSelector_A",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 47,
+          "Name": "CompositeWorkItem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 48,
+          "Name": "MaterialReferenceManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 49,
+          "Name": "IAssemblyLoadProxy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 50,
+          "Name": "InputRegistering",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 51,
+          "Name": "TMP_TextEventHandler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 52,
+          "Name": "RawImage",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 53,
+          "Name": "DelegateUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 54,
+          "Name": "FontData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 55,
+          "Name": "MaterialQuality",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 56,
+          "Name": "Dispatcher",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 57,
+          "Name": "BaseInput",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 58,
+          "Name": "SignalEmitter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 59,
+          "Name": "ScheduledInvocationComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 60,
+          "Name": "ControlTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 61,
+          "Name": "MousePositionDebug",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 62,
+          "Name": "Volume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 63,
+          "Name": "SerializableProjectConfiguration",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 64,
+          "Name": "ProbeReferenceVolume.Streaming",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 65,
+          "Name": "AsyncOperation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 66,
+          "Name": "EnumerableTestMethodCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 67,
+          "Name": "MouseSliderScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 68,
+          "Name": "TMP_DigitValidator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 69,
+          "Name": "ScrollRect",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 70,
+          "Name": "NewtonsoftSerializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 71,
+          "Name": "DebugUIHandlerProgressBar",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 72,
+          "Name": "BullyScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 73,
+          "Name": "IAssemblyWrapper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 74,
+          "Name": "IPlayerId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 75,
+          "Name": "TextUnderliner",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 76,
+          "Name": "TimeControlPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 77,
+          "Name": "ServiceRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 78,
+          "Name": "ILayerable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 79,
+          "Name": "KeyframeUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 80,
+          "Name": "NavMeshModifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 81,
+          "Name": "BaseInputModule",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 82,
+          "Name": "ArmModel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 83,
+          "Name": "AnalyticsContainer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 84,
+          "Name": "TimelineUndo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 85,
+          "Name": "TMP_SpriteCharacter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 86,
+          "Name": "RemoteTestResultSender",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 87,
+          "Name": "TMP_TextProcessingStack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 88,
+          "Name": "IMaterialModifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 89,
+          "Name": "TMP_TextInfoDebugTool",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 90,
+          "Name": "TMP_Compatibility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 91,
+          "Name": "ActivationTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 92,
+          "Name": "IVivoxTokenProviderInternal",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 93,
+          "Name": "EventInterfaces",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 94,
+          "Name": "ProjectConfiguration",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 95,
+          "Name": "ControlsMenu",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 96,
+          "Name": "ConfigurationUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 97,
+          "Name": "ComponentRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 98,
+          "Name": "CoroutineRunner",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 99,
+          "Name": "TMP_UiFrameRateCounter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 100,
+          "Name": "CoreRegistryInitializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 101,
+          "Name": "SpriteState",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 102,
+          "Name": "PlayerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 103,
+          "Name": "RaycasterManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 104,
+          "Name": "RestoreTestContextAfterDomainReload",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 105,
+          "Name": "DebugDisplaySettingsUI",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 106,
+          "Name": "TMP_Settings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 107,
+          "Name": "CoreMetrics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 108,
+          "Name": "DpCanvasScaler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 109,
+          "Name": "ShaderPropAnimator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 110,
+          "Name": "PlaymodeTestsControllerSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 111,
+          "Name": "DependencyTreeExceptions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 112,
+          "Name": "Locale",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 113,
+          "Name": "TMP_FontFeaturesCommon",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 114,
+          "Name": "MeshGizmo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 115,
+          "Name": "GameControllerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 116,
+          "Name": "IServerAccessToken",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 117,
+          "Name": "IAccessToken",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 118,
+          "Name": "SwingArmModel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 119,
+          "Name": "IUnityServices",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 120,
+          "Name": "BasicButtonScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 121,
+          "Name": "MarkerTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 122,
+          "Name": "Scrollbar",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 123,
+          "Name": "DisabledMetricsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 124,
+          "Name": "DebugUIHandlerContainer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 125,
+          "Name": "ArrayExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 126,
+          "Name": "RemoveRange.Extensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 127,
+          "Name": "DebugUIHandlerFloatField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 128,
+          "Name": "ProbeVolumeBakingProcessSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 129,
+          "Name": "IInstallationId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 130,
+          "Name": "BackButtonScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 131,
+          "Name": "TouchInputModule",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 132,
+          "Name": "CameraController",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 133,
+          "Name": "TMP_InputField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 134,
+          "Name": "UnityAnalyticsIdentifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 135,
+          "Name": "TestActionCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 136,
+          "Name": "Texture2DAtlasDynamic",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 137,
+          "Name": "Api",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 138,
+          "Name": "Ua2CoreInitializeCallback",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 139,
+          "Name": "AssemblyWrapper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 140,
+          "Name": "VertexJitter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 141,
+          "Name": "ProbeReferenceVolume.Debug",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 142,
+          "Name": "IAccessTokenObserver",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 143,
+          "Name": "ToggleGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 144,
+          "Name": "OutOfOrderExpectedLogMessageException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 145,
+          "Name": "DisabledDiagnostics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 146,
+          "Name": "HorizontalLayoutGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 147,
+          "Name": "LayoutElement",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 148,
+          "Name": "TMP_Style",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 149,
+          "Name": "QuarterSpawnScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 150,
+          "Name": "DisabledDiagnosticsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 151,
+          "Name": "Mask",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 152,
+          "Name": "SweepScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 153,
+          "Name": "TMP_DefaultControls",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 154,
+          "Name": "PickupScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 155,
+          "Name": "ContentSizeFitter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 156,
+          "Name": "Extrapolation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 157,
+          "Name": "Event",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 158,
+          "Name": "IConfigurationLoader",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 159,
+          "Name": "IInitializablePackageV2",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 160,
+          "Name": "TextContainer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 161,
+          "Name": "Vector4EqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 162,
+          "Name": "RectMask2D",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 163,
+          "Name": "FrameTimeBottleneck",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 164,
+          "Name": "DebugUIHandlerVector4",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 165,
+          "Name": "DebugUI.Fields",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 166,
+          "Name": "TestCommandPcHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 167,
+          "Name": "TMP_ScrollbarEventHandler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 168,
+          "Name": "ILogScope",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 169,
+          "Name": "TextureXR",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 170,
+          "Name": "LockedServiceRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 171,
+          "Name": "RaycastResult",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 172,
+          "Name": "EnumerableTestState",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 173,
+          "Name": "NavMeshModifierVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 174,
+          "Name": "ILayoutElement",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 175,
+          "Name": "IClipRegion",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 176,
+          "Name": "RenderGraphPass",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 177,
+          "Name": "BaseDelegator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 178,
+          "Name": "TestMustExpectAllLogsAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 179,
+          "Name": "IAdditionalData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 180,
+          "Name": "Documentation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 181,
+          "Name": "ITestRunCallback",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 182,
+          "Name": "ServicesBehaviour",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 183,
+          "Name": "TileLayoutUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 184,
+          "Name": "IActionScheduler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 185,
+          "Name": "FontUpdateTracker",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 186,
+          "Name": "DisabledMetrics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 187,
+          "Name": "TrackAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 188,
+          "Name": "PlayerMovement",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 189,
+          "Name": "QuaternionEqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 190,
+          "Name": "EnumerableApplyChangesToContextCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 191,
+          "Name": "IDiagnosticsComponentProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 192,
+          "Name": "TMP_Asset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 193,
+          "Name": "IDebugDisplaySettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 194,
+          "Name": "PlayModeRunnerCallback",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 195,
+          "Name": "XRSystem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 196,
+          "Name": "DebugUIHandlerIntField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 197,
+          "Name": "DoorScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 198,
+          "Name": "TimelineAttributes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 199,
+          "Name": "ColorUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 200,
+          "Name": "PauseMenuScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 201,
+          "Name": "AudioQueueScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 202,
+          "Name": "StreamingAssetsUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 203,
+          "Name": "TimelineCreateUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 204,
+          "Name": "PlayerConnectionMessageIds",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 205,
+          "Name": "ProbeReferenceVolume.ReflProbeNormalization",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 206,
+          "Name": "BaseRaycaster",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 207,
+          "Name": "AnalyticsServiceInstance",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 208,
+          "Name": "MarkerList",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 209,
+          "Name": "FSRUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 210,
+          "Name": "PrefabControlPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 211,
+          "Name": "PlayerTestAssemblyProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 212,
+          "Name": "DynamicResolutionHandler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 213,
+          "Name": "TextConsoleSimulator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 214,
+          "Name": "Vector4ComparerWithEqualsOperator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 215,
+          "Name": "GraphicRebuildTracker",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 216,
+          "Name": "DebugUIHandlerVector2",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 217,
+          "Name": "RemoteTestResultDataWithTestData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 218,
+          "Name": "DebugUIHandlerRow",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 219,
+          "Name": "UnityLogCheckDelegatingCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 220,
+          "Name": "TMP_ResourcesManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 221,
+          "Name": "ProbeReferenceVolumeProfile",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 222,
+          "Name": "ControlPlayableAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 223,
+          "Name": "XROcclusionMesh",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 224,
+          "Name": "IUserIdentifierProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 225,
+          "Name": "RenderGraphResourcePool",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 226,
+          "Name": "TMP_Character",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 227,
+          "Name": "TMP_TextInfo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 228,
+          "Name": "RenderGraphResources",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 229,
+          "Name": "LogScope",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 230,
+          "Name": "Vector3EqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 231,
+          "Name": "ITestSuiteModifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 232,
+          "Name": "HaltonSequence",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 233,
+          "Name": "IMarker",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 234,
+          "Name": "DebugUI",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 235,
+          "Name": "IServiceRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 236,
+          "Name": "HableCurve",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 237,
+          "Name": "IVolumetricCloud",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 238,
+          "Name": "PrincipalScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 239,
+          "Name": "DebugUIHandlerValueTuple",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 240,
+          "Name": "Button",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 241,
+          "Name": "DebugUIHandlerFoldout",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 242,
+          "Name": "RTHandles",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 243,
+          "Name": "TMP_TextUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 244,
+          "Name": "AudioPlayableAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 245,
+          "Name": "ObjectSpin",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 246,
+          "Name": "StandaloneInputModule",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 247,
+          "Name": "ActionDelegator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 248,
+          "Name": "BitFieldAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 249,
+          "Name": "INotificationOptionProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 250,
+          "Name": "BufferX",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 251,
+          "Name": "SecretScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 252,
+          "Name": "XRGraphics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 253,
+          "Name": "TMP_Text",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 254,
+          "Name": "ProbeReferenceVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 255,
+          "Name": "BitArray",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 256,
+          "Name": "IDebugDisplaySettingsQuery",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 257,
+          "Name": "VertexZoom",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 258,
+          "Name": "DependencyTreeInitializeOrderSorter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 259,
+          "Name": "ChatController",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 260,
+          "Name": "ITimeControl",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 261,
+          "Name": "TMP_TextElement",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 262,
+          "Name": "UnityPlatformAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 263,
+          "Name": "TMP_ColorGradient",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 264,
+          "Name": "DebugUIHandlerToggleHistory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 265,
+          "Name": "VolumeComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 266,
+          "Name": "ProbeTouchupVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 267,
+          "Name": "Physics2DRaycaster",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 268,
+          "Name": "XRBuiltinShaderConstants",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 269,
+          "Name": "SessionManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 270,
+          "Name": "ReadOnlyHttpResponse",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 271,
+          "Name": "Swap.Extensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 272,
+          "Name": "ActionScheduler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 273,
+          "Name": "UnityAdsIdentifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 274,
+          "Name": "ProbeIndexOfIndices",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 275,
+          "Name": "Vector2EqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 276,
+          "Name": "DebugUIHandlerColor",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 277,
+          "Name": "IPackageRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 278,
+          "Name": "UiSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 279,
+          "Name": "VerticalLayoutGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 280,
+          "Name": "UnityTestExecutionContext",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 281,
+          "Name": "TrackedPoseDriver",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 282,
+          "Name": "ChannelToken",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 283,
+          "Name": "IServerEnvironmentId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 284,
+          "Name": "UnexpectedLogMessageException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 285,
+          "Name": "UnityWorkItemDataHolder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 286,
+          "Name": "TMP_SpriteGlyph",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 287,
+          "Name": "DebugFrameTiming",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 288,
+          "Name": "Vector3ComparerWithEqualsOperator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 289,
+          "Name": "WorkItemFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 290,
+          "Name": "IWire",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 291,
+          "Name": "ITimeProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 292,
+          "Name": "CoreRegistration",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 293,
+          "Name": "NavMeshAgentRay",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 294,
+          "Name": "MissingComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 295,
+          "Name": "TMP_FontFeatureTable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 296,
+          "Name": "TestResultRenderer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 297,
+          "Name": "MultipleDisplayUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 298,
+          "Name": "RenderGraphLogger",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 299,
+          "Name": "DebugUIHandlerPanel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 300,
+          "Name": "Text",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 301,
+          "Name": "IStateSerializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 302,
+          "Name": "UnityTearDownAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 303,
+          "Name": "GlobalDynamicResolutionSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 304,
+          "Name": "ConstantBuffer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 305,
+          "Name": "IAnalyticsUserId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 306,
+          "Name": "FreeCamera",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 307,
+          "Name": "IMaskable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 308,
+          "Name": "Navigation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 309,
+          "Name": "NotebookScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 310,
+          "Name": "AlarmClockScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 311,
+          "Name": "PostBuildCleanupAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 312,
+          "Name": "ExecuteEvents",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 313,
+          "Name": "IUnityThreadUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 314,
+          "Name": "TMP_SpriteAnimator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 315,
+          "Name": "MemoryConfigurationLoader",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 316,
+          "Name": "CoreLogger",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 317,
+          "Name": "IServiceComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 318,
+          "Name": "Billboard",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 319,
+          "Name": "Vector2ComparerWithEqualsOperator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 320,
+          "Name": "TMP_CoroutineTween",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 321,
+          "Name": "BsodaEffectScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 322,
+          "Name": "TimelineClip",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 323,
+          "Name": "TestResultExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 324,
+          "Name": "DebugUIHandlerBitField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 325,
+          "Name": "ClipCaps",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 326,
+          "Name": "IPropertyCollector",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 327,
+          "Name": "Slider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 328,
+          "Name": "Clipping",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 329,
+          "Name": "Playlist",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 330,
+          "Name": "HttpOptions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 331,
+          "Name": "TMP_FrameRateCounter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 332,
+          "Name": "TextureCurve",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 333,
+          "Name": "ConstraintsExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 334,
+          "Name": "FailCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 335,
+          "Name": "TestRunCallbackListener",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 336,
+          "Name": "UIController",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 337,
+          "Name": "TMP_UpdateManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 338,
+          "Name": "Synthesizer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 339,
+          "Name": "CoreUnsafeUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 340,
+          "Name": "StencilMaterial",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 341,
+          "Name": "GraphicRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 342,
+          "Name": "OrderedTestSuiteModifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 343,
+          "Name": "ClipUpgrade",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 344,
+          "Name": "HelpUrls",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 345,
+          "Name": "TMP_TextParsingUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 346,
+          "Name": "TMP_EditorResourceManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 347,
+          "Name": "TrackColorAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 348,
+          "Name": "Is",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 349,
+          "Name": "FacultyTriggerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 350,
+          "Name": "UiManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 351,
+          "Name": "TMP_MaterialManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 352,
+          "Name": "EnumerableRetryTestCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 353,
+          "Name": "ShaderVariablesProbeVolumes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 354,
+          "Name": "NavMeshLink",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 355,
+          "Name": "TMP_ExampleScript_01",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 356,
+          "Name": "Settings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 357,
+          "Name": "FirstPrizeSpriteScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 358,
+          "Name": "DebugUpdater",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 359,
+          "Name": "ColorSpaceUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 360,
+          "Name": "Hammersley",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 361,
+          "Name": "RuntimeClip",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 362,
+          "Name": "RuntimeClipBase",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 363,
+          "Name": "HuggingScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 364,
+          "Name": "IJsonSerializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 365,
+          "Name": "BaseMeshEffect",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 366,
+          "Name": "TMP_FontAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 367,
+          "Name": "ResourceReloader",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 368,
+          "Name": "EntranceScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 369,
+          "Name": "IdentityManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 370,
+          "Name": "CorePackageInitializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 371,
+          "Name": "AnalyticsOptionsExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 372,
+          "Name": "StreamingAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 373,
+          "Name": "TestListenerWrapper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 374,
+          "Name": "TestPlatform",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 375,
+          "Name": "TestEnumerator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 376,
+          "Name": "AnimationPreviewUpdateCallback",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 377,
+          "Name": "PointerEventData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 378,
+          "Name": "EnvironmentsOptionsExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 379,
+          "Name": "FirstPrizeScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 380,
+          "Name": "Logger",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 381,
+          "Name": "TestRunCallbackAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 382,
+          "Name": "RuntimeElement",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 383,
+          "Name": "TextMeshSpawner",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 384,
+          "Name": "EventSystem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 385,
+          "Name": "DebugUIHandlerCanvas",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 386,
+          "Name": "TMPro_ExtensionMethods",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 387,
+          "Name": "ScoreScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 388,
+          "Name": "NoKeyboardScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 389,
+          "Name": "DebugManager.UIState",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 390,
+          "Name": "TaskAsyncOperation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 391,
+          "Name": "IDebugDisplaySettingsData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 392,
+          "Name": "ShaderDebugPrintManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 393,
+          "Name": "WarpTextExample",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 394,
+          "Name": "UnityWorkItem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 395,
+          "Name": "DebugUIHandlerObjectList",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 396,
+          "Name": "IAnalyticsStandardEventComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 397,
+          "Name": "TMP_InputValidator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 398,
+          "Name": "TimelineClipExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 399,
+          "Name": "NavMeshSurface",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 400,
+          "Name": "PanelRaycaster",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 401,
+          "Name": "Selectable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 402,
+          "Name": "AcquisitionSourceEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 403,
+          "Name": "VolumeStack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 404,
+          "Name": "UnityCombinatorialStrategy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 405,
+          "Name": "CursorControllerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 406,
+          "Name": "UnityWebRequestUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 407,
+          "Name": "TMP_Dropdown",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 408,
+          "Name": "SerializableEnum",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 409,
+          "Name": "MaskUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 410,
+          "Name": "CoroutineTween",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 411,
+          "Name": "UnityServicesInternal",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 412,
+          "Name": "LightAnchor",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 413,
+          "Name": "DetentionTextScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 414,
+          "Name": "PlaymodeWorkItemFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 415,
+          "Name": "BeforeAfterTestCommandState",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 416,
+          "Name": "TimelinePlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 417,
+          "Name": "MouseoverScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 418,
+          "Name": "AnalyticsForgetter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 419,
+          "Name": "UnityServicesInitializer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 420,
+          "Name": "IInitializablePackage",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 421,
+          "Name": "RemoteTestResultDataFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 422,
+          "Name": "Misc",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 423,
+          "Name": "DiskCache",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 424,
+          "Name": "LayoutUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 425,
+          "Name": "PlayableTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 426,
+          "Name": "ColorBlock",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 427,
+          "Name": "ImmediateEnumerableCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 428,
+          "Name": "TMP_PhoneNumberValidator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 429,
+          "Name": "IProjectConfiguration",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 430,
+          "Name": "ConfigurationCollectionHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 431,
+          "Name": "TMP_SpriteAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 432,
+          "Name": "InputManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 433,
+          "Name": "IMeshModifier",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 434,
+          "Name": "ExitButtonScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 435,
+          "Name": "AspectRatioFitter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 436,
+          "Name": "DebugUIHandlerPersistentCanvas",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 437,
+          "Name": "FastAction",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 438,
+          "Name": "UnityThreadUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 439,
+          "Name": "IRemoteTestResultDataFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 440,
+          "Name": "UnityTestAssemblyRunner",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 441,
+          "Name": "LensFlareDataSRP",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 442,
+          "Name": "TMP_TextElement_Legacy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 443,
+          "Name": "CraftersTriggerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 444,
+          "Name": "IEditModeTestYieldInstruction",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 445,
+          "Name": "ICurvesOwner",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 446,
+          "Name": "Marker",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 447,
+          "Name": "PanelEventHandler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 448,
+          "Name": "GridLayoutGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 449,
+          "Name": "ServicesInitializationException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 450,
+          "Name": "AudioTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 451,
+          "Name": "TestExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 452,
+          "Name": "DiscreteTime",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 453,
+          "Name": "DebugUIHandlerButton",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 454,
+          "Name": "TransactionEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 455,
+          "Name": "HDROutputUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 456,
+          "Name": "CommonErrorCodes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 457,
+          "Name": "LensFlareCommonSRP",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 458,
+          "Name": "Benchmark01_UGUI",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 459,
+          "Name": "IntervalTree",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 460,
+          "Name": "DependencyTree",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 461,
+          "Name": "Toggle",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 462,
+          "Name": "TMP_CharacterInfo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 463,
+          "Name": "AssemblyNameFilter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 464,
+          "Name": "LuckyCharms",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 465,
+          "Name": "VertexColorCycler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 466,
+          "Name": "BaseEventData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 467,
+          "Name": "ExternalUserIdProperty",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 468,
+          "Name": "IGraphicEnabledDisabled",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 469,
+          "Name": "RenderGraphResourceRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 470,
+          "Name": "CraftersScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 471,
+          "Name": "TransitionArmModel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 472,
+          "Name": "ServicesCreationException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 473,
+          "Name": "AnalyticsService",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 474,
+          "Name": "AILocationSelectorScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 475,
+          "Name": "XRPass",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 476,
+          "Name": "Utils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 477,
+          "Name": "TextMeshPro",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 478,
+          "Name": "CustomEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 479,
+          "Name": "InvalidSignatureException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 480,
+          "Name": "TMP_Sprite",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 481,
+          "Name": "TMPro_EventManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 482,
+          "Name": "DebugUIHandlerObjectPopupField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 483,
+          "Name": "MaskableGraphic",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 484,
+          "Name": "IVolumeDebugSettings",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 485,
+          "Name": "DebugDisplaySettingsVolumes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 486,
+          "Name": "UnityTestAssemblyBuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 487,
+          "Name": "LogMatch",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 488,
+          "Name": "DebugUIHandlerToggle",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 489,
+          "Name": "StdGenerator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 490,
+          "Name": "DebugUI.Panel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 491,
+          "Name": "PlaytimeScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 492,
+          "Name": "XRLayout",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 493,
+          "Name": "TestEnumeratorWrapper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 494,
+          "Name": "WarningScreenScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 495,
+          "Name": "InfiniteRuntimeClip",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 496,
+          "Name": "EndlessNotebookScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 497,
+          "Name": "IEnvironments",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 498,
+          "Name": "PackageRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 499,
+          "Name": "UnityServicesBuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 500,
+          "Name": "IComponentRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 501,
+          "Name": "SimpleScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 502,
+          "Name": "ClipperRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 503,
+          "Name": "HttpRequestExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 504,
+          "Name": "CoreDiagnostics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 505,
+          "Name": "IMonoBehaviourTest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 506,
+          "Name": "RuntimeTestRunnerFilter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 507,
+          "Name": "TMP_TextSelector_B",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 508,
+          "Name": "DebugManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 509,
+          "Name": "DebugShapes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 510,
+          "Name": "DeviceVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 511,
+          "Name": "Buffer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 512,
+          "Name": "ServicesInitializationEvents",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 513,
+          "Name": "IMetrics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 514,
+          "Name": "UnityThreadUtilsInternal",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 515,
+          "Name": "CameraOffset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 516,
+          "Name": "SdkVersion",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 517,
+          "Name": "VolumeDebugData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 518,
+          "Name": "AnimationOutputWeightProcessor",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 519,
+          "Name": "PlatformSpecificMenu",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 520,
+          "Name": "EnvMapAnimator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 521,
+          "Name": "TextMeshProFloatingText",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 522,
+          "Name": "CoreRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 523,
+          "Name": "ProbeVolumePositioning",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 524,
+          "Name": "TMP_UpdateRegistery",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 525,
+          "Name": "HorizontalOrVerticalLayoutGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 526,
+          "Name": "DataPrivacyButton",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 527,
+          "Name": "Graphic",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 528,
+          "Name": "ClickableTest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 529,
+          "Name": "Benchmark03",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 530,
+          "Name": "CustomSignalEventDrawer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 531,
+          "Name": "ProbeVolumePerSceneData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 532,
+          "Name": "XRGraphicsAutomatedTests",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 533,
+          "Name": "UnhandledLogMessageException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 534,
+          "Name": "ProfilingScope",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 535,
+          "Name": "CoreStatsHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 536,
+          "Name": "BasePoseProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 537,
+          "Name": "TMP_StyleSheet",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 538,
+          "Name": "Blitter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 539,
+          "Name": "BatchRendererGroupGlobals",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 540,
+          "Name": "IVirtualTexturingEnabledRenderPipeline",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 541,
+          "Name": "IEnvironmentId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 542,
+          "Name": "CloudProjectId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 543,
+          "Name": "IPrebuildSceneSetup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 544,
+          "Name": "TransactionCurrencyConverter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 545,
+          "Name": "CircularDependencyException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 546,
+          "Name": "AttributeHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 547,
+          "Name": "RenderGraphResourceTexture",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 548,
+          "Name": "ICloudBackground",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 549,
+          "Name": "FloatEqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 550,
+          "Name": "UtcTimeProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 551,
+          "Name": "DependencyTreeExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 552,
+          "Name": "ITextPreProcessor",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 553,
+          "Name": "TimeNotificationBehaviour",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 554,
+          "Name": "RemoteTestData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 555,
+          "Name": "CameraCaptureBridge",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 556,
+          "Name": "AxisEventData",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 557,
+          "Name": "XRUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 558,
+          "Name": "ScheduleRuntimeClip",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 559,
+          "Name": "PowerOfTwoTextureAtlas",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 560,
+          "Name": "CoreRenderPipelinePreferences",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 561,
+          "Name": "IDebugDisplaySettingsPanel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 562,
+          "Name": "CorePackageRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 563,
+          "Name": "ConstructDelegator",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 564,
+          "Name": "RenderPipelineResources",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 565,
+          "Name": "TMP_RichTextTagsCommon",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 566,
+          "Name": "SignalTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 567,
+          "Name": "CoroutineTestWorkItem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 568,
+          "Name": "IPropertyPreview",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 569,
+          "Name": "TMP_LineInfo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 570,
+          "Name": "DebugUIHandlerWidget",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 571,
+          "Name": "DebugUIHandlerObject",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 572,
+          "Name": "HashExceptions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 573,
+          "Name": "NotificationUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 574,
+          "Name": "SynchronousFilter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 575,
+          "Name": "SetPropertyUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 576,
+          "Name": "IOuterUnityTestAction",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 577,
+          "Name": "Persistence",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 578,
+          "Name": "DebugManager.Actions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 579,
+          "Name": "StandardEventServiceComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 580,
+          "Name": "DebugUIHandlerValue",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 581,
+          "Name": "CommandBufferPool",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 582,
+          "Name": "AsyncOperationExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 583,
+          "Name": "IExternalUserId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 584,
+          "Name": "DirectorControlPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 585,
+          "Name": "Metrics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 586,
+          "Name": "MoveTest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 587,
+          "Name": "DefaultControls",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 588,
+          "Name": "CanvasUpdateRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 589,
+          "Name": "TimelineAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 590,
+          "Name": "DataPrivacy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 591,
+          "Name": "ProbeVolumeAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 592,
+          "Name": "ProbeBrickIndex",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 593,
+          "Name": "PickupAnimationScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 594,
+          "Name": "ExternalUserId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 595,
+          "Name": "TimelineHelpURLAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 596,
+          "Name": "AsyncOperationAwaiter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 597,
+          "Name": "InstallationId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 598,
+          "Name": "IAsyncTestAssemblyBuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 599,
+          "Name": "TMPro_InstructionOverlay",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 600,
+          "Name": "TransactionFailedEvent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 601,
+          "Name": "DebugUIHandlerIndirectFloatField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 602,
+          "Name": "VertexHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 603,
+          "Name": "PhysicsRaycaster",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 604,
+          "Name": "AmbienceScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 605,
+          "Name": "Shake Wall Script",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 606,
+          "Name": "ExitTriggerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 607,
+          "Name": "DebugUIHandlerGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 608,
+          "Name": "RectangularVertexClipper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 609,
+          "Name": "DebugFirstPrizeScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 610,
+          "Name": "PreserveDependencyAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 611,
+          "Name": "EndlessTextScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 612,
+          "Name": "AnimationTriggers",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 613,
+          "Name": "IAsyncOperationAwaiter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 614,
+          "Name": "DefaultTestWorkItem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 615,
+          "Name": "CameraScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 616,
+          "Name": "ConditionalIgnoreAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 617,
+          "Name": "DrumsFade",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 618,
+          "Name": "CoreUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 619,
+          "Name": "XRView",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 620,
+          "Name": "StartButton",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 621,
+          "Name": "IAnalyticsService",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 622,
+          "Name": "AgentTest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 623,
+          "Name": "LogAssert",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 624,
+          "Name": "TMP_SelectionCaret",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 625,
+          "Name": "IChannelTokenProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 626,
+          "Name": "LayoutGroup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 627,
+          "Name": "BsodaSparyScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 628,
+          "Name": "PointerInputModule",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 629,
+          "Name": "LensFlareComponentSRP",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 630,
+          "Name": "BufferedRTHandleSystem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 631,
+          "Name": "UnitySetUpAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 632,
+          "Name": "DebugUIHandlerVector3",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 633,
+          "Name": "ToggleInt",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 634,
+          "Name": "ProbeVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 635,
+          "Name": "YouWonScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 636,
+          "Name": "ToggleIntFoldoutAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 637,
+          "Name": "IMask",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 638,
+          "Name": "IQosResults",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 639,
+          "Name": "TMP_PackageResourceImporter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 640,
+          "Name": "RenderGraph",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 641,
+          "Name": "Shadow",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 642,
+          "Name": "AnimatorBindingCache",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 643,
+          "Name": "AllocatingGCMemoryConstraint",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 644,
+          "Name": "EventTrigger",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 645,
+          "Name": "Lip-Sync Script",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 646,
+          "Name": "HashUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 647,
+          "Name": "MetricsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 648,
+          "Name": "GroupTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 649,
+          "Name": "InputField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 650,
+          "Name": "ITestRunnerListener",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 651,
+          "Name": "PrebuildSceneSetupAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 652,
+          "Name": "ActivationControlPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 653,
+          "Name": "AnimationTrack",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 654,
+          "Name": "DebugScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 655,
+          "Name": "UnityTestMethodCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 656,
+          "Name": "IVivox",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 657,
+          "Name": "TrackExtensions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 658,
+          "Name": "SkewTextExample",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 659,
+          "Name": "LockedPackageRegistry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 660,
+          "Name": "VolumeParameter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 661,
+          "Name": "IDebugTools",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 662,
+          "Name": "NearExitTriggerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 663,
+          "Name": "ColorEqualityComparer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 664,
+          "Name": "ProbeVolumeGIContributor",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 665,
+          "Name": "SignalAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 666,
+          "Name": "TMP_TextEventCheck",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 667,
+          "Name": "BaldiScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 668,
+          "Name": "FrameTimeSample",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 669,
+          "Name": "VolumeProfile",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 670,
+          "Name": "MathGameScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 671,
+          "Name": "Diagnostics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 672,
+          "Name": "AudioMixerProperties",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 673,
+          "Name": "ServicesInitialization",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 674,
+          "Name": "CoreMatrixUtils",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 675,
+          "Name": "RenderGraphDefaultResources",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 676,
+          "Name": "UnityWebRequestClient",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 677,
+          "Name": "SwingingDoorScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 678,
+          "Name": "WebRequestHelper",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 679,
+          "Name": "AsyncOperationBase",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 680,
+          "Name": "IChannel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 681,
+          "Name": "IEnumerableTestMethodCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 682,
+          "Name": "UnityProjectNotLinkedException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 683,
+          "Name": "Script",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 684,
+          "Name": "Benchmark04",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 685,
+          "Name": "GraphicRaycaster",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 686,
+          "Name": "RenderGraphObjectPool",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 687,
+          "Name": "TapePlayerScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 688,
+          "Name": "OnAwakeTrigger",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 689,
+          "Name": "EnumerableSetUpTearDownCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 690,
+          "Name": "UnityServices",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 691,
+          "Name": "ConfigurationEntry",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 692,
+          "Name": "HttpRequest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 693,
+          "Name": "TestResultRendererCallback",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 694,
+          "Name": "SetUpTearDownCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 695,
+          "Name": "ActivationMixerPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 696,
+          "Name": "Outline",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 697,
+          "Name": "DummyShaderGraphLibrary",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 698,
+          "Name": "TMP_MeshInfo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 699,
+          "Name": "DebugUIHandlerMessageBox",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 700,
+          "Name": "EnumerableRepeatedTestCommand",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 701,
+          "Name": "TeleType",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 702,
+          "Name": "DebugUIHandlerUIntField",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 703,
+          "Name": "UIFoldout",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 704,
+          "Name": "TMP_SpriteAssetImportFormats",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 705,
+          "Name": "VertexShakeB",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 706,
+          "Name": "SignalReceiver",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 707,
+          "Name": "ShaderGeneratorAttributes",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 708,
+          "Name": "DebugDisplaySettingsPanel",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 709,
+          "Name": "ICloudProjectId",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 710,
+          "Name": "WeightUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 711,
+          "Name": "DebugUIHandlerHBox",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 712,
+          "Name": "Benchmark02",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 713,
+          "Name": "RenderGraphBuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 714,
+          "Name": "IService",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 715,
+          "Name": "ReadOnlyHttpRequest",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 716,
+          "Name": "XRMirrorView",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 717,
+          "Name": "SongPlayer",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 718,
+          "Name": "CategoryFilterExtended",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 719,
+          "Name": "RenderGraphResourceRendererList",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 720,
+          "Name": "DebugUIHandlerEnumHistory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 721,
+          "Name": "InitializationOptions",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 722,
+          "Name": "NeedMoreScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 723,
+          "Name": "RTHandleSystem",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 724,
+          "Name": "DebugUIHandlerVBox",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 725,
+          "Name": "DefaultSettingsScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 726,
+          "Name": "IDiagnosticsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 727,
+          "Name": "TMPro_MeshUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 728,
+          "Name": "RTHandle",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 729,
+          "Name": "HttpResponse",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 730,
+          "Name": "FullNameFilter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 731,
+          "Name": "Environments",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 732,
+          "Name": "ScriptingRuntimeProxy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 733,
+          "Name": "TestCommandBuilder",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 734,
+          "Name": "IDataProvider",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 735,
+          "Name": "TextMeshProUGUI",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 736,
+          "Name": "CameraSwitcher",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 737,
+          "Name": "StreamingAssetsConfigurationLoader",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 738,
+          "Name": "ParticleControlPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 739,
+          "Name": "IMetricsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 740,
+          "Name": "TMP_FontAssetCommon",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 741,
+          "Name": "VolumeManager",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 742,
+          "Name": "TimeUtility",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 743,
+          "Name": "JumpRopeScript",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 744,
+          "Name": "VertexShakeA",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 745,
+          "Name": "IDiagnostics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 746,
+          "Name": "SphericalHarmonics",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 747,
+          "Name": "PlayerQuitHandler",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 748,
+          "Name": "Benchmark01",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 749,
+          "Name": "DiagnosticsFactory",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 750,
+          "Name": "IAsyncOperation",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 751,
+          "Name": "AssemblyLoadProxy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 752,
+          "Name": "PackageInitializationInfo",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 753,
+          "Name": "MenuController",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 754,
+          "Name": "AnalyticsUserIdServiceComponent",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 755,
+          "Name": "StacktraceFilter",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 756,
+          "Name": "ReflectionMethodsCache",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 757,
+          "Name": "ActivationPlayableAsset",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 758,
+          "Name": "BasicScriptPlayable",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 759,
+          "Name": "IScriptingRuntimeProxy",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 760,
+          "Name": "Image",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 761,
+          "Name": "TMP_ShaderUtilities",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 762,
+          "Name": "UnityTestAttribute",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 763,
+          "Name": "IVolume",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 764,
+          "Name": "IPostBuildCleanup",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 765,
+          "Name": "UnityTestTimeoutException",
+          "Type": "MonoScript"
+        },
+        {
+          "PathID": 766,
+          "Name": "LockedComponentRegistry",
+          "Type": "MonoScript"
+        }
+      ]
+    }
+  ]
+}

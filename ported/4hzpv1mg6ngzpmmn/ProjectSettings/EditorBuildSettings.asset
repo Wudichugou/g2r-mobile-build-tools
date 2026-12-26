@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/Warning.unity
+    guid: 1023f284ba7b95f45a10c5d6fb4a2068
+  - enabled: 1
+    path: Assets/Scene/MainMenu.unity
+    guid: e4935f7c9c16f504fad24aaf0255c9ab
+  - enabled: 1
+    path: Assets/Scene/School.unity
+    guid: 02778db063e5ee846980944a550e48a8
+  - enabled: 1
+    path: Assets/Scene/GameOver.unity
+    guid: 4644d2a577aa0364cbb41653ef96a4e1
+  - enabled: 1
+    path: Assets/Scene/Results.unity
+    guid: 4f49a095b96fff04cad354f346d4c914
+  - enabled: 1
+    path: Assets/Scene/Secret.unity
+    guid: 451d7e74e1d983e469c71600a735c076
+  - enabled: 1
+    path: Assets/Scene/TestRoom.unity
+    guid: 988906bddf9696d4d8f08c5c53d2b7ef
+  - enabled: 1
+    path: Assets/Scene/LuckyCharms.unity
+    guid: 39972332791bad145bcfe13f493f4f2a
+  m_configObjects: {}
